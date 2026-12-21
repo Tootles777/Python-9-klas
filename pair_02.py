@@ -40,8 +40,34 @@
 #for i in range(1, 11):
 #    if i % 2 == 0:
 #        print(i)
-a=int(input())
-b=0
-for i in range(1, a+1):
-    b=b+i
-print(b)
+#a=int(input())
+#b=0
+#for i in range(1, a+1):
+#    b=b+i
+#print(b)
+#b=1
+#while b<21:
+#    print(b)
+#    b=b+1
+#name=""
+#username="admin"
+#n=3
+#while name!= username and n>0:
+#    name=input("print your username")
+#    if name==username:
+#        print('ok')
+#    else:
+#        print("try again")
+#        n -= 1
+#    print(f'Залишилось: {n} спроб')
+
+#or i in range(1,26):
+#    print(i)
+#    if i%3==0 and i%5==0:
+#        break
+
+n=1
+while n<=20:
+    if n%2==0:
+        print(n)
+    n +=1
